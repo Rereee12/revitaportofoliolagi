@@ -1,0 +1,403 @@
+
+/* =========================
+   DASAR WEBSITE
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff9fb;
+    color: #765866;
+    overflow-x: hidden;
+}
+
+section {
+    scroll-margin-top: 75px;
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+/* =========================
+   BUNGA ANIMASI
+========================= */
+
+#flower-container {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.floating-flower {
+    position: absolute;
+    top: -40px;
+    color: #e9a6bd;
+    opacity: 0.65;
+    animation: flower-fall linear forwards;
+    text-shadow: 0 2px 5px #f8dce6;
+}
+
+@keyframes flower-fall {
+    0% {
+        transform: translateY(-20px) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.7;
+    }
+
+    90% {
+        opacity: 0.6;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    background: rgba(255, 239, 245, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 15px 0;
+    box-shadow: 0 3px 15px rgba(201, 130, 157, 0.10);
+}
+
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 700;
+    color: #c87594 !important;
+}
+
+.navbar-brand span {
+    color: #e9a6bd;
+}
+
+.nav-link {
+    color: #8d6375 !important;
+    font-size: 14px;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #d77d9e !important;
+}
+
+/* =========================
+   HERO / BERANDA
+========================= */
+
+.hero {
+    background:
+        radial-gradient(circle at 10% 20%, #ffe5ee 0, transparent 30%),
+        radial-gradient(circle at 90% 80%, #fce4ed 0, transparent 30%),
+        linear-gradient(135deg, #fff8fa, #fff0f5);
+    position: relative;
+}
+
+.hero-text {
+    position: relative;
+    z-index: 2;
+}
+
+.welcome {
+    color: #d486a4;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    color: #765365;
+    font-size: clamp(35px, 5vw, 58px);
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #d47f9f;
+}
+
+.hero-description {
+    max-width: 500px;
+    line-height: 1.9;
+    color: #927483;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.btn-pink {
+    background: #d88ba7;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 30px;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-pink:hover {
+    background: #bd6e8d;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* Hiasan profil */
+
+.profile-decoration {
+    position: relative;
+    display: inline-block;
+    padding: 20px;
+}
+
+.profile-circle {
+    width: 260px;
+    height: 260px;
+    background: linear-gradient(145deg, #f7cbd9, #fce9ef);
+    border: 10px solid white;
+    border-radius: 50%;
+    box-shadow: 0 10px 35px rgba(206, 133, 160, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.flower-decoration {
+    position: absolute;
+    top: 0;
+    right: 5px;
+    color: #d98ba8;
+    font-size: 45px;
+}
+
+.heart-decoration {
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    color: #d98ba8;
+    font-size: 45px;
+}
+
+/* =========================
+   JUDUL SECTION
+========================= */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading p {
+    color: #d58ba7;
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #815c70;
+    margin-top: 10px;
+}
+
+.section-heading span {
+    display: block;
+    color: #d98ba8;
+    font-size: 25px;
+    margin-top: 8px;
+}
+
+/* =========================
+   TENTANG SAYA
+========================= */
+
+.about-card {
+    max-width: 850px;
+    margin: auto;
+    padding: 40px;
+    background: white;
+    border: 1px solid #f7dce6;
+    border-radius: 25px;
+    box-shadow: 0 8px 30px rgba(199, 133, 158, 0.08);
+    line-height: 2;
+    text-align: center;
+    font-size: 14px;
+}
+
+.about-card p:last-child {
+    margin-bottom: 0;
+}
+
+/* =========================
+   PENDIDIKAN DAN KEAHLIAN
+========================= */
+
+.education-section {
+    background: #fff0f5;
+}
+
+.info-card {
+    height: 100%;
+    padding: 35px 25px;
+    text-align: center;
+    background: white;
+    border: 1px solid #f6dce6;
+    border-radius: 22px;
+    box-shadow: 0 8px 25px rgba(199, 133, 158, 0.08);
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(199, 133, 158, 0.15);
+}
+
+.card-icon {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.info-card h4 {
+    font-family: 'Playfair Display', serif;
+    color: #bd7894;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.info-card p {
+    color: #856a79;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.info-card span {
+    color: #d58ba7;
+    font-size: 12px;
+}
+
+/* =========================
+   KONTAK
+========================= */
+
+.contact-card {
+    max-width: 750px;
+    margin: auto;
+    padding: 40px 25px;
+    text-align: center;
+    background: linear-gradient(135deg, #fff0f5, #ffe3ec);
+    border-radius: 25px;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.contact-decoration {
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #d98ba8;
+    color: white;
+    padding: 30px 15px;
+    text-align: center;
+    font-size: 13px;
+    position: relative;
+    z-index: 6;
+}
+
+footer p {
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+footer small {
+    opacity: 0.85;
+}
+
+/* =========================
+   RESPONSIVE HP
+========================= */
+
+@media (max-width: 768px) {
+
+    .section-padding {
+        padding: 75px 0;
+    }
+
+    .hero {
+        text-align: center;
+        padding-top: 80px;
+        padding-bottom: 50px;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .profile-circle {
+        width: 200px;
+        height: 200px;
+    }
+
+    .profile-circle span {
+        font-size: 75px;
+    }
+
+    .profile-decoration {
+        margin-top: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .about-card {
+        padding: 25px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+}
+
+/* Mengurangi animasi jika pengguna memilih reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
